@@ -5,8 +5,8 @@
 ---
 
 <div>
-    <a target="_blank" href="https://franc-maconnerie.ca">
-      <img src="./images/common/logo.png" alt="Julio Torres Freemasonry" width="300"/>
+    <a target="_blank" href="https://github.com/RegimentalEthos">
+      <img src="./images/common/RegimentalEthos-avatar.png" alt="RegimentalEthos" width="300"/>
     </a>
 </div>
 
