@@ -98,12 +98,12 @@ Sgt Charles Alexander served in the 8th Regiment "Royal Rifles" from 1908. With 
 
 June 3rd 1916 - Death of his father, [Major Alexander Young](./ayoung.md), in Ypres, Belgium.
 
-**11th Canadian Infantry Brigade MG Coy**
+**11th Canadian Infantry Brigade Machine Gun Coy**
 - Aug 12th 1916 - Disembark at Le Havre   
 - **[SOMME]**   
 - Oct 21st to Nov 11th 1916 - Battle of the Somme (Regina and Desire trenches)
 
-**16 MGC Coy** 
+**16th Canadian Machine Gun Company** 
 - **[VIMY]**
 - Apr 9th to 11th 1916 - Battle of Vimy Ridge   
 - **[PASSCHENDAELE]**   
@@ -111,7 +111,7 @@ June 3rd 1916 - Death of his father, [Major Alexander Young](./ayoung.md), in Yp
 - June 27th 1917 - Action near Avion
 - Oct 27th 1917 - Action at Decline Copse 
 
-**4th CMGC**  
+**4th Battalion Canadian Machine Gun Company**  
 - **[CANADA 100 DAYS]**
 - Aug 9th to 11th 1918 - Battle of Amiens 
 - Sep 1st to 2nd 1918 - Battle of Drocourt-Queant
