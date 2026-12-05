@@ -148,7 +148,7 @@ He served in CANADA, England and France with the 12th Battalion. 11th Brigade Ma
 > Source: The Fifth Supplement to the London Gazette(of Friday 3 May 1919), issue 31370 page 6837 [^MC]   
 > There was no citation since it was awarded in the Kings birthday honours list.
 
-  [^MC]:(https://www.thegazette.co.uk/London/issue/31370/page/6837)    
+  [^MC]:[London Gazette - Military Cross Award for Charles](https://www.thegazette.co.uk/London/issue/31370/page/6837)    
   *Lt. Charles Alexander Young, 4th Bn., Can.    
   M.G. Corps*
 
@@ -686,7 +686,7 @@ She's also provided great photos that allowed a peek into the private life of Br
 **Military Cross, MC**  
 La Croix militaire peut être décernée aux officiers de grades ne dépassant pas le grade effectif de capitaine (autrement dit, les majors à titre temporaire et par intérim y sont admissibles) ou aux adjudants, en reconnaissance de services distingués et méritoires au combat. En 1920, les conditions ont été modifiées afin de préciser clairement que la Croix devait reconnaître les services courageux et distingués en présence de l’ennemi, et que les officiers de la marine et de l’aviation pouvaient l’obtenir pour des services courageux et distingués au sol. - Anciens Combattants Canada.[^2]   
 
-[^2]: https://www.worldanvil.com/w/je-me-souviens/a/croix-militaire-item
+[^2]: [La Croix Militaire](https://www.worldanvil.com/w/je-me-souviens/a/croix-militaire-item)
 
 Identifying the need to recognize junior commissioned officers and senior non-commissioned officers, the Military Cross was established on 28 December 1914 for commissioned officers of the substantive rank of Captain or below and for Warrant Officers. It was awarded for gallant and distinguished service in battle and recipients were entitled to the post-nominal letters MC.[^3]   
 [^3]: https://www.warmuseum.ca/tilston-medals-collection/medals/25/
