@@ -64,7 +64,7 @@ Brother Charles was captured after the end of the battle, on Dec 28th. He was th
 
 Click on the image below to hear the podcast episode that traces the story of Charles Alexander's in a 20 minute chat, where the fundamental points of his biography are discussed. 
 
-<a href="https://soundcloud.com/julio-cesar-21/podcast-lieutenant-colonel"><img src="./images/cayoung/podcast.png" /></a>
+<a target="_blank" href="https://soundcloud.com/julio-cesar-21/podcast-lieutenant-colonel"><img src="./images/cayoung/podcast.png" /></a>
 
 ## First World War
 
@@ -96,14 +96,14 @@ Sgt Charles Alexander served in the 8th Regiment "Royal Rifles" from 1908. With 
 
 ### Timeline of the Great War 
 
-June 3rd 1916 - Death of his father, Major [Alexander Young](./ayoung.md), in Ypres, Belgium.
+June 3rd 1916 - Death of his father, [Major Alexander Young](./ayoung.md), in Ypres, Belgium.
 
 **11th Canadian Infantry Brigade MG Coy**
 - Aug 12th 1916 - Disembark at Le Havre   
 - **[SOMME]**   
 - Oct 21st to Nov 11th 1916 - Battle of the Somme (Regina and Desire trenches)
 
-**16 MCG Coy** 
+**16 MGC Coy** 
 - **[VIMY]**
 - Apr 9th to 11th 1916 - Battle of Vimy Ridge   
 - **[PASSCHENDAELE]**   
@@ -119,8 +119,8 @@ June 3rd 1916 - Death of his father, Major [Alexander Young](./ayoung.md), in Yp
 - Nov 1st to 2nd 1918 - Battle of Valenciennes 
 
 
-[^8thReg]: https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/infantry-regiments/voltigeurs-quebec.html
-[^Voyage]: https://www.canadiansoldiers.com/regiments/cef/012battalion.htm
+[^8thReg]: [Voltigeurs de Québec](https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages/infantry-regiments/voltigeurs-quebec.html)
+[^Voyage]: [12th Battalion](https://www.canadiansoldiers.com/regiments/cef/012battalion.htm)
 [^Salisbury]: [The First Canadian Contingent on Salisbury Plain](https://militaryandfamilyhistory.blog/2014/10/25/the-first-canadian-contingent-on-salisbury-plain/)
 
 **Rank detail:**     
