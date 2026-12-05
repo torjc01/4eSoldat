@@ -14,11 +14,10 @@
 
 <!-- FIN ENTETE -->
 
+**Legend** 
 ```
-Legend 
-
 [[[ text ]]]  - original text written up for the article
-{{{ text }}}  - text paraprasing a source text; question, observation, of a source text
+{ { { text } } }  - text paraprasing a source text; question, observation, of a source text
 no-delimiters - direct copy from a source text.
 ```
 
