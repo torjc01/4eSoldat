@@ -5,16 +5,14 @@
 ---
 
 <div>
-    <a target="_blank" href="https://franc-maconnerie.ca">
-      <img src="./images/common/logo.png" alt="Julio Torres Freemasonry" width="300"/>
+    <a target="_blank" href="https://github.com/RegimentalEthos">
+      <img src="./images/common/RegimentalEthos-avatar.png" alt="RegimentalEthos" width="300"/>
     </a>
 </div>
 
 --- 
 
 <!-- FIN ENTETE -->
-
-
 
 ```
 Legend 
@@ -61,6 +59,12 @@ At Second World War, by the end of 1941, he is sent with the Royal Rifles to imp
 Brother Charles was captured after the end of the battle, on Dec 28th. He was the last to surrender command. He and his last troops were then captured. He was sent to the prisoner camp system, inside which he would spend the rest of the war, up to September 1945.
 
 ]]]
+
+## Podcast 
+
+Click on the image below to hear the podcast episode that traces the story of Charles Alexander's in a 20 minute chat, where the fundamental points of his biography are discussed. 
+
+<a href="https://soundcloud.com/julio-cesar-21/podcast-lieutenant-colonel"><img src="./images/cayoung/podcast.png" /></a>
 
 ## First World War
 
@@ -362,12 +366,11 @@ His sister, Florence May Young was a Nursing Sister in the war, decorated with t
 [His cousin-in-law: Lt Harold Victor Fellows](./hvfellows.md)
 
 
-
 ## Membres de la famille ayant étés Vénérable Maîtres d'Albion
 
-Right Worshipful Brother William Grincell Fellows had the distinction of being the Worshipful Master of the two oldest lodges in Québec: Antiquity Lodge No.1 in 1899 and Albion Lodge No.2 in 1908. 
+[Right Worshipful Brother William Grincell Fellows](./wgfellows.md) (Charles' uncle) had the distinction of being the Worshipful Master of the two oldest lodges in Québec: Antiquity Lodge No.1 in 1899 and Albion Lodge No.2 in 1908. 
 
-Right Worshipful Brother Alexander Young was the Master of the Lodge for the year of 1913, shortly before deploying to the European theatre on First World War, where he would pay the ultimate sacrifice for his country.
+[Right Worshipful Brother Alexander Young](./ayoung.md) (Charles' father) was the Master of the Lodge for the year of 1913, shortly before deploying to the European theatre on First World War, where he would pay the ultimate sacrifice for his country.
 
 
 <img src="./images/common/pastMasters.png" />
@@ -397,8 +400,6 @@ Right Worshipful Brother Alexander Young was the Master of the Lodge for the yea
 |12|Colonial Auxiliary Forces Officers Decoration (VD) |
 |13|Colonial Auxiliary Forces Long Service Medal |
 
-
-
 <img src="./images/cayoung/Coronation.jpeg" />
 
 **Souvenirs de la présence à la Coronation de la Reine Elizabeth II, à l'Abbaie de Westminster, le 2 juin 1953. Source: family photo.**
@@ -422,13 +423,13 @@ Right Worshipful Brother Alexander Young was the Master of the Lodge for the yea
 
 ALBION 
 
-- Possibilité d'en discuter avec le T V Fr Arthur Ward - il était le VM de la loge lors du décès du Fr Young
+- [OK] Possibilité d'en discuter avec le T V Fr Arthur Ward - il était le VM de la loge lors du décès du Fr Young. 
 - [OK] Vérifier dans les archives les dates d'Initiation, passage et élévation du Fr Charles Young 
 - [OK] Checker s'il y a des faits saillants sur Fr Young dans les procès-verbaux de la secrétaire
 - [OK] Vérifier si l'on a une statistique de la proportion de frères qui sont militaires dans l'active, ou qui sont passés par les forces. Non, il n'y a pas. 
 - Vérifier les données du TVF William Grincell Fellows (oncle de l'épouse) - vénérable Maître d'Albion l'année 1908
 - Vérifier les données du Fr Alfred Grincell Fellows (Père de l'épouse)
-- Vérifier auprès des archives si les frères Alfred Fellows, bien comme le frère Charles, étaient des membres effectifs d'Albion ou d'autre loge
+- [OK] Vérifier auprès des archives si les frères Alfred Fellows, bien comme le frère Charles, étaient des membres effectifs d'Albion ou d'autre loge
 - [OK] Demander le logo de la loge à Éric ou à Richard 
 
 OTHER TASKS
@@ -438,7 +439,7 @@ OTHER TASKS
 - [OK] Check with Jayne des infos sur le service militaire de son père 
 - [OK] Écrire un résumé du drama des Fellows 
 - Faire recherche au registre foncier de la municipalité de Lac-St-Joseph pour retrouver le challet familial. 
-- annuaires telephoniques: achar número de telefone e endereços
+- Annuaires telephoniques: trouver adresses et numéros de téléphones.
 - Poser la question aux architectes de la loge: comment retacer la toponymie ancienne de la ville de Québec? 
 
 # References 
