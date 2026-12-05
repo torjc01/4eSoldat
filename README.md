@@ -56,7 +56,7 @@ After the Great War, he joined the permanent armed forces under the Royal Rifles
 
 At Second World War, by the end of 1941, he is sent with the Royal Rifles to improve the defense of the colony of Hong Kong. This was a request from the British War Cabinet that Canada complied to. On Dec 8th 1941, the day after Pearl Harbor attack, the Japanese attacked the colony. The defenders, British, Indian, Hong Kong volunteers and Canadians, put up a defense and were able to resist up to the 24th. On Christmas day, seeing that further resistance would be futile, the governor ordered all troops to surrender and avoid further life loss.
 
-Brother Charles was captured after the end of the battle, on Dec 28th. He was the last to surrender command. He and his last troops were then captured. He was sent to the prisoner camp system, inside which he would spend the rest of the war, up to September 1945.
+Charles Alexander was captured after the end of the battle, on Dec 28th. He was the last to surrender command. He and his last troops were then captured. They were sent to the prisoner camp system, inside which they would spend the rest of the war, up to September 1945.
 
 ]]]
 
@@ -252,9 +252,9 @@ Commanding officer of the "A" Coy, 1st Btn RRC
 
 **In the fourth row from the bottom, 3rd from the left is X96 Major Charles A. Young of the Royal Rifles of Canada. <br/>Apparently this photo was taken just after liberation. <br/>Source: Copied with permission from the HKVCA Photo Gallery. Copyright remains with the original owner.**
 
-## Brother Charles' War Diary 
+## Charles' War Diary 
 
-Brother Charles kept a diary throughout the captivity period where he and other fellows jotted down, scribbled, and let out on paper the fellings of being held prisoners.  
+Charles kept a diary throughout the captivity period where he and other fellows jotted down, scribbled, and let out on paper the fellings of being held prisoners.  
 
 <img src="./images/cayoung/HKDiary01.JPG" width="600"/>
 <img src="./images/cayoung/HKDiary02.JPG" width="600"/>
@@ -335,11 +335,11 @@ The tomb is located in lot #1840, section K, and is located by the GPS coordinat
 
 Arbre généalogique approximative de la famille du Fr Charles Alexander Young. J'ai identifié à date trois générations de la famille qui ont appartenues à la franc-maçonnerie (quatre personnes ayant appartenu à Albion), et quatre générations qui ont appartenues aux Forces Canadiennes, dans le service militaire actif dans des zones de conflit (Northwest Rebellion, Boer War, Great War, WWII et guerre de la Corée). 
 
-Brother Alexander Young was a Major at the time he fell in the [Battle of Sactuary Wood](https://www.veterans.gc.ca/eng/remembrance/memorials/hill-62) (Hill 62) near Ypres; before, he had fought the Campaign in South Africa. 
+[Brother Alexander Young](./ayoung.md) was a Major at the time he fell in the [Battle of Sactuary Wood](https://www.veterans.gc.ca/eng/remembrance/memorials/hill-62) (Hill 62) near Ypres; before, he had fought the Campaign in South Africa. 
 
-Brother Alfred Grincell Fellows was a most beloved Sergeant-Major of 8th Regt RCGA in Québec City, who passed away before the war. He was lamented by a large crowd in his inhumation.
+[Brother Alfred Grincell Fellows](./agfellows.md) was a most beloved Sergeant-Major of 8th Regt RCGA in Québec City, who passed away before the war. He was lamented by a large crowd in his inhumation.
 
-Brother William Grincell Fellows served in the Northwest Rebellion, and afterwards served as a Sergeant-Major in the Royal Canadian Regiment. He helped create the Railway Construction Regiment just before the Great War. He was a Major at the time, and could not be deployed with the Regiment because of health issues, what eventually led to his retirement from the Force. 
+[Brother William Grincell Fellows](./wgfellows.md) served in the Northwest Rebellion, and afterwards served as a Sergeant-Major in the Royal Canadian Regiment. He helped create the Railway Construction Regiment just before the Great War. He was a Major at the time, and could not be deployed with the Regiment because of health issues, what eventually led to his retirement from the Force. 
 
 His sister, Florence May Young was a Nursing Sister in the war, decorated with the Associate Royal Red Cross, Second Class. And his wife, who he met in Europe during the war, was also a Nursing Sister! 
 
